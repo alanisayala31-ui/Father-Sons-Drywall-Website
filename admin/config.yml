@@ -1,0 +1,63 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Netlify Identity for authentication
+local_backend: true
+
+# Media files configuration
+media_folder: "assets/images/gallery"
+public_folder: "assets/images/gallery"
+
+# Collections
+collections:
+  - name: "gallery"
+    label: "Gallery"
+    label_singular: "Gallery Item"
+    description: "Manage your portfolio/gallery images"
+    folder: "_data/gallery"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    fields:
+      - label: "Image"
+        name: "image"
+        widget: "image"
+        required: true
+        hint: "Upload a project image (recommended: 800x600 or larger)"
+
+      - label: "Project Title"
+        name: "title"
+        widget: "string"
+        required: true
+        hint: "Title shown when hovering over the image"
+
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Residential", value: "residential" }
+          - { label: "Commercial", value: "commercial" }
+        default: "residential"
+        required: true
+
+      - label: "Location"
+        name: "location"
+        widget: "string"
+        required: true
+        hint: "e.g., Twin Cities, Burnsville, Minneapolis"
+
+      - label: "Order"
+        name: "order"
+        widget: "number"
+        default: 0
+        value_type: "int"
+        hint: "Lower numbers appear first (0, 1, 2...)"
+
+      - label: "Featured on Homepage"
+        name: "featured"
+        widget: "boolean"
+        default: false
+        hint: "Show this item in the homepage gallery preview"

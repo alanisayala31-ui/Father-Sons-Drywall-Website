@@ -1,0 +1,8 @@
+{
+  "image": "assets/images/gallery/gallery-project-1.jpeg",
+  "title": "Residential Project",
+  "category": "residential",
+  "location": "Twin Cities",
+  "order": 1,
+  "featured": true
+}

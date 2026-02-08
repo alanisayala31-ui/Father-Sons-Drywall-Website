@@ -1,0 +1,5 @@
+# https://www.netlify.com/docs/redirects/
+# Handle SPA routing - not needed for static sites but good to have
+
+# Redirect old /projects.html to /gallery.html if anyone bookmarked it
+/projects.html    /gallery.html   301

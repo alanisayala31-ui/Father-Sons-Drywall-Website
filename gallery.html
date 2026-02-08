@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Father & Sons Drywall</title>
+    <meta name="description"
+        content="View our portfolio of completed drywall projects in the Twin Cities Metro Area. Residential, commercial, and repair work showcased.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-[#f7f5f2] text-[#3d4a3e] antialiased selection:bg-[#d4a853] selection:text-[#1a1f2e]">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-[#1a1f2e]/90 backdrop-blur-md border-b border-[#f7f5f2]/10">
+        <div class="w-full px-4 lg:px-8 2xl:px-16">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-36 w-auto">
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Home</a>
+                    <a href="services.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Services</a>
+                    <a href="gallery.html" class="text-sm text-[#d4a853] font-medium transition-colors">Gallery</a>
+                    <a href="about-us.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">About Us</a>
+                    <a href="contact.html"
+                        class="bg-[#d4a853] text-[#1a1f2e] hover:bg-[#c4b396] px-5 py-2.5 rounded text-sm font-semibold transition-all transform hover:scale-105">Contact
+                        Us</a>
+                </div>
+                <label for="mobile-menu-toggle" class="lg:hidden cursor-pointer text-[#f7f5f2] hover:text-[#d4a853]">
+                    <iconify-icon icon="solar:hamburger-menu-linear" width="28"></iconify-icon>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <input type="checkbox" id="mobile-menu-toggle" class="hidden">
+    <div id="overlay" class="fixed inset-0 bg-[#1a1f2e]/80 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-[#f7f5f2] z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col p-8">
+        <div class="flex justify-between items-center mb-10">
+            <span class="text-[#1a1f2e] font-semibold tracking-tight text-lg">MENU</span>
+            <label for="mobile-menu-toggle" class="cursor-pointer text-[#3d4a3e]">
+                <iconify-icon icon="solar:close-circle-linear" width="32"></iconify-icon>
+            </label>
+        </div>
+        <div class="flex flex-col gap-6">
+            <a href="index.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Home</a>
+            <a href="services.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Services</a>
+            <a href="gallery.html" class="text-xl font-medium text-[#d4a853]">Gallery</a>
+            <a href="about-us.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">About Us</a>
+            <a href="contact.html"
+                class="mt-4 bg-[#1a1f2e] text-[#f7f5f2] text-center py-4 rounded font-semibold">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <header class="relative h-[50vh] flex items-center justify-center overflow-hidden bg-[#1a1f2e]">
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/gallery/gallery-office-renovation.jpg" alt="Project Gallery"
+                class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1a1f2e] via-[#1a1f2e]/50 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center reveal active">
+            <span class="text-[#c4b396] font-semibold tracking-widest text-xs uppercase mb-4 block">Our Work</span>
+            <h1 class="text-4xl md:text-6xl font-semibold text-[#f7f5f2] tracking-tight mb-4">
+                See the Difference
+            </h1>
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-4 mt-8">
+                <button
+                    class="filter-btn active px-4 py-2 text-sm text-[#e8e6e2] hover:text-[#f7f5f2] transition-colors"
+                    data-filter="all">All Projects</button>
+                <button class="filter-btn px-4 py-2 text-sm text-[#e8e6e2]/60 hover:text-[#f7f5f2] transition-colors"
+                    data-filter="residential">Home Projects</button>
+                <button class="filter-btn px-4 py-2 text-sm text-[#e8e6e2]/60 hover:text-[#f7f5f2] transition-colors"
+                    data-filter="commercial">Business Builds</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Description -->
+    <section class="py-16 bg-[#f7f5f2]">
+        <div class="max-w-4xl mx-auto px-6 text-center reveal">
+            <h2 class="text-2xl md:text-3xl font-semibold text-[#1a1f2e] tracking-tight mb-6">Our Recent Projects</h2>
+            <p class="text-[#3d4a3e]/80 leading-relaxed mb-4">
+                At Father & Sons Drywall, we take pride in our craftsmanship and attention to detail. Each project
+                showcases our commitment to high-quality work, ensuring that every drywall installation is seamless and
+                visually appealing. Our team works diligently to maintain a clean job site, respecting your space as if
+                it were our own.
+            </p>
+            <p class="text-[#3d4a3e]/80 leading-relaxed">
+                Every project we undertake reflects our family values of trust and quality. We are proud to showcase our
+                work in the Twin Cities Metro Area.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-16 bg-[#e8e6e2]/30">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <!-- Gallery items will be dynamically inserted here -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                <!-- Loading state -->
+                <div id="gallery-loading" class="col-span-full text-center py-12">
+                    <iconify-icon icon="solar:loading-linear" width="40"
+                        class="animate-spin text-[#c4b396]"></iconify-icon>
+                    <p class="text-[#3d4a3e]/60 mt-4">Loading gallery...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-[#1a1f2e] text-[#f7f5f2]">
+        <div class="max-w-3xl mx-auto px-6 text-center reveal">
+            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-6">Let's Talk About Your Project</h2>
+            <p class="text-[#e8e6e2]/80 text-lg mb-10 leading-relaxed">
+                Whether it's a small repair or a large build, we'll walk you through it step by step—with clear pricing
+                and no pressure.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html"
+                    class="px-8 py-4 bg-[#d4a853] text-[#1a1f2e] rounded font-semibold hover:bg-[#c4b396] transition-all shadow-lg shadow-[#d4a853]/20 flex items-center justify-center gap-2">
+                    Get a Free Estimate
+                    <iconify-icon icon="solar:arrow-right-linear" width="20"></iconify-icon>
+                </a>
+                <a href="tel:+16513413697"
+                    class="px-8 py-4 bg-transparent border border-[#f7f5f2]/30 text-[#f7f5f2] rounded font-semibold hover:bg-[#f7f5f2]/10 transition-all flex items-center justify-center gap-2">
+                    <iconify-icon icon="solar:phone-linear" width="20"></iconify-icon>
+                    (651) 341-3697
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1f2e] text-[#e8e6e2] pt-20 pb-10 border-t border-[#f7f5f2]/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-60 w-auto">
+                    </a>
+                    <p class="text-sm text-[#e8e6e2]/60 mb-6">Family-run drywall experts serving the Twin Cities Metro
+                        Area.</p>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="index.html" class="hover:text-[#d4a853]">Home</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Services</a></li>
+                        <li><a href="gallery.html" class="hover:text-[#d4a853]">Gallery</a></li>
+                        <li><a href="about-us.html" class="hover:text-[#d4a853]">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Drywall Installation</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Finishing</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Repairs</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Commercial</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-sm text-[#e8e6e2]/70">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:map-point-linear" class="mt-0.5 text-[#d4a853]"></iconify-icon>
+                            <span>Burnsville, Minnesota</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:phone-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="tel:+16513413697" class="hover:text-[#d4a853]">(651) 341-3697</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:letter-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="mailto:fatherandsonsdrywallpros@gmail.com"
+                                class="hover:text-[#d4a853] break-all">fatherandsonsdrywallpros@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-[#f7f5f2]/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#e8e6e2]/40">
+                <p>© 2024 Father & Sons Drywall. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-[#e8e6e2]">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#e8e6e2]">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Script -->
+    <script src="js/main.js"></script>
+    <script>
+        // Gallery Data Files (this list is managed by Decap CMS)
+        const galleryFiles = [
+            '_data/gallery/residential-project.json',
+            '_data/gallery/commercial-office.json',
+            '_data/gallery/kitchen-remodel.json',
+            '_data/gallery/living-room.json',
+            '_data/gallery/complete-renovation.json',
+            '_data/gallery/residential-loft.json',
+            '_data/gallery/commercial-buildout.json',
+            '_data/gallery/bathroom-remodel.json',
+            '_data/gallery/basement-finish.json'
+        ];
+
+        // Create gallery item HTML
+        function createGalleryItem(item) {
+            const categoryLabel = item.category === 'commercial' ? 'Commercial' : 'Residential';
+            return `
+                <div class="gallery-item group relative overflow-hidden rounded-xl cursor-pointer aspect-[4/3]"
+                    data-category="${item.category}">
+                    <img src="${item.image}" alt="${item.title}"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#1a1f2e] via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-0 left-0 p-6 z-10 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-[#c4b396] text-xs font-semibold tracking-wide uppercase block mb-1">${categoryLabel}</span>
+                        <h3 class="text-[#f7f5f2] font-semibold text-lg">${item.title}</h3>
+                        ${item.location ? `<p class="text-[#e8e6e2]/70 text-sm">${item.location}</p>` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Load and render gallery
+        async function loadGallery() {
+            const grid = document.getElementById('gallery-grid');
+            const loading = document.getElementById('gallery-loading');
+
+            try {
+                // Fetch all gallery JSON files
+                const items = await Promise.all(
+                    galleryFiles.map(async (file) => {
+                        try {
+                            const response = await fetch(file);
+                            if (!response.ok) return null;
+                            return await response.json();
+                        } catch {
+                            return null;
+                        }
+                    })
+                );
+
+                // Filter out failed requests and sort by order
+                const validItems = items
+                    .filter(item => item !== null)
+                    .sort((a, b) => (a.order || 0) - (b.order || 0));
+
+                // Remove loading state
+                if (loading) loading.remove();
+
+                // Render items
+                if (validItems.length === 0) {
+                    grid.innerHTML = '<p class="col-span-full text-center py-12 text-[#3d4a3e]/60">No gallery items found.</p>';
+                    return;
+                }
+
+                grid.innerHTML = validItems.map(createGalleryItem).join('');
+
+                // Animate items in
+                const galleryItems = document.querySelectorAll('.gallery-item');
+                galleryItems.forEach((item, index) => {
+                    setTimeout(() => {
+                        item.classList.add('show');
+                    }, index * 100);
+                });
+
+                // Setup filtering
+                setupFiltering();
+
+            } catch (error) {
+                console.error('Error loading gallery:', error);
+                if (loading) {
+                    loading.innerHTML = '<p class="text-red-500">Error loading gallery. Please refresh the page.</p>';
+                }
+            }
+        }
+
+        // Setup gallery filtering
+        function setupFiltering() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button styling
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'text-[#e8e6e2]');
+                        b.classList.add('text-[#e8e6e2]/60');
+                    });
+                    btn.classList.add('active', 'text-[#e8e6e2]');
+                    btn.classList.remove('text-[#e8e6e2]/60');
+
+                    const filter = btn.dataset.filter;
+                    const galleryItems = document.querySelectorAll('.gallery-item');
+
+                    galleryItems.forEach((item, index) => {
+                        const category = item.dataset.category;
+                        const shouldShow = filter === 'all' || category === filter;
+
+                        if (shouldShow) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.classList.add('show');
+                            }, index * 50);
+                        } else {
+                            item.classList.remove('show');
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+        }
+
+        // Load gallery on page load
+        document.addEventListener('DOMContentLoaded', loadGallery);
+    </script>
+</body>
+
+</html>

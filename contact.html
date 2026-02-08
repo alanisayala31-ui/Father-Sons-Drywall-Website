@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Father & Sons Drywall</title>
+    <meta name="description"
+        content="Contact Father & Sons Drywall for a free estimate. Serving the Twin Cities Metro Area with quality drywall services.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-[#f7f5f2] text-[#3d4a3e] antialiased selection:bg-[#d4a853] selection:text-[#1a1f2e]">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-[#1a1f2e]/90 backdrop-blur-md border-b border-[#f7f5f2]/10">
+        <div class="w-full px-4 lg:px-8 2xl:px-16">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-36 w-auto">
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Home</a>
+                    <a href="services.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Services</a>
+                    <a href="gallery.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Gallery</a>
+                    <a href="about-us.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">About Us</a>
+                    <a href="contact.html"
+                        class="bg-[#d4a853] text-[#1a1f2e] hover:bg-[#c4b396] px-5 py-2.5 rounded text-sm font-semibold transition-all transform hover:scale-105">Contact
+                        Us</a>
+                </div>
+                <label for="mobile-menu-toggle" class="lg:hidden cursor-pointer text-[#f7f5f2] hover:text-[#d4a853]">
+                    <iconify-icon icon="solar:hamburger-menu-linear" width="28"></iconify-icon>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <input type="checkbox" id="mobile-menu-toggle" class="hidden">
+    <div id="overlay" class="fixed inset-0 bg-[#1a1f2e]/80 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-[#f7f5f2] z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col p-8">
+        <div class="flex justify-between items-center mb-10">
+            <span class="text-[#1a1f2e] font-semibold tracking-tight text-lg">MENU</span>
+            <label for="mobile-menu-toggle" class="cursor-pointer text-[#3d4a3e]">
+                <iconify-icon icon="solar:close-circle-linear" width="32"></iconify-icon>
+            </label>
+        </div>
+        <div class="flex flex-col gap-6">
+            <a href="index.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Home</a>
+            <a href="services.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Services</a>
+            <a href="gallery.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Gallery</a>
+            <a href="about-us.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">About Us</a>
+            <a href="contact.html"
+                class="mt-4 bg-[#1a1f2e] text-[#f7f5f2] text-center py-4 rounded font-semibold">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <header class="relative h-[40vh] flex items-center justify-center overflow-hidden bg-[#1a1f2e]">
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/gallery/contact-twin-cities-skyline.jpg" alt="Twin Cities Skyline"
+                class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1a1f2e] via-[#1a1f2e]/60 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center reveal active">
+            <span class="text-[#c4b396] font-semibold tracking-widest text-xs uppercase mb-4 block">Get In Touch</span>
+            <h1 class="text-4xl md:text-6xl font-semibold text-[#f7f5f2] tracking-tight mb-4">
+                Contact Us
+            </h1>
+            <p class="text-lg text-[#e8e6e2]/80 max-w-xl mx-auto">
+                We're here to assist you with all your drywall needs across the Twin Cities Metro Area.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-[#f7f5f2]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+
+                <!-- Contact Form -->
+                <div class="reveal-left">
+                    <h2 class="text-3xl font-semibold text-[#1a1f2e] tracking-tight mb-2">Get in Touch</h2>
+                    <p class="text-[#3d4a3e]/70 mb-8">We're here to help with your drywall needs!</p>
+
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+                        class="space-y-6" id="contact-form">
+                        <input type="hidden" name="form-name" value="contact">
+                        <p class="hidden">
+                            <label>Don't fill this out: <input name="bot-field"></label>
+                        </p>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="input-group">
+                                <label for="name" class="block text-sm font-medium text-[#1a1f2e] mb-2">
+                                    <iconify-icon icon="solar:user-linear" class="inline mr-1"></iconify-icon>
+                                    Full Name
+                                </label>
+                                <input type="text" id="name" name="name" required
+                                    class="w-full px-4 py-3 rounded-lg border border-[#e8e6e2] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4a853] focus:border-transparent transition-all"
+                                    placeholder="Your name">
+                            </div>
+                            <div class="input-group">
+                                <label for="email" class="block text-sm font-medium text-[#1a1f2e] mb-2">
+                                    <iconify-icon icon="solar:letter-linear" class="inline mr-1"></iconify-icon>
+                                    Email Address
+                                </label>
+                                <input type="email" id="email" name="email" required
+                                    class="w-full px-4 py-3 rounded-lg border border-[#e8e6e2] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4a853] focus:border-transparent transition-all"
+                                    placeholder="your@email.com">
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="input-group">
+                                <label for="phone" class="block text-sm font-medium text-[#1a1f2e] mb-2">
+                                    <iconify-icon icon="solar:phone-linear" class="inline mr-1"></iconify-icon>
+                                    Phone Number
+                                </label>
+                                <input type="tel" id="phone" name="phone"
+                                    class="w-full px-4 py-3 rounded-lg border border-[#e8e6e2] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4a853] focus:border-transparent transition-all"
+                                    placeholder="(555) 123-4567">
+                            </div>
+                            <div class="input-group">
+                                <label for="service" class="block text-sm font-medium text-[#1a1f2e] mb-2">
+                                    <iconify-icon icon="solar:clipboard-list-linear" class="inline mr-1"></iconify-icon>
+                                    Service Needed
+                                </label>
+                                <select id="service" name="service"
+                                    class="w-full px-4 py-3 rounded-lg border border-[#e8e6e2] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4a853] focus:border-transparent transition-all">
+                                    <option value="">Select a service</option>
+                                    <option value="installation">Drywall Installation</option>
+                                    <option value="finishing">Drywall Finishing</option>
+                                    <option value="repair">Drywall Repair</option>
+                                    <option value="commercial">Commercial Project</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message" class="block text-sm font-medium text-[#1a1f2e] mb-2">
+                                <iconify-icon icon="solar:chat-line-linear" class="inline mr-1"></iconify-icon>
+                                Project Details
+                            </label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="w-full px-4 py-3 rounded-lg border border-[#e8e6e2] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4a853] focus:border-transparent transition-all resize-none"
+                                placeholder="Tell us about your project..."></textarea>
+                        </div>
+
+                        <button id="submitBtn" type="submit"
+                            class="w-full md:w-auto px-8 py-4 bg-[#d4a853] text-[#1a1f2e] rounded font-semibold hover:bg-[#c4b396] hover:scale-[1.02] transition-all shadow-lg shadow-[#d4a853]/10 flex items-center justify-center gap-2 group">
+                            <span class="btn-text">Send Message</span>
+                            <iconify-icon class="btn-icon group-hover:translate-x-1 transition-transform"
+                                icon="solar:plain-3-linear" width="20"></iconify-icon>
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="success-message"
+                        class="hidden mt-6 p-6 bg-[#3d4a3e]/10 border border-[#3d4a3e]/20 rounded-lg text-center">
+                        <iconify-icon icon="solar:check-circle-linear"
+                            class="text-[#3d4a3e] text-4xl mb-2"></iconify-icon>
+                        <h3 class="text-lg font-semibold text-[#1a1f2e]">Thank you!</h3>
+                        <p class="text-[#3d4a3e]/80">We'll be in touch shortly.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="reveal-right">
+                    <div class="bg-[#1a1f2e] text-[#f7f5f2] rounded-2xl p-10 h-full">
+                        <h3 class="text-2xl font-semibold mb-8">Contact Information</h3>
+
+                        <div class="space-y-8">
+                            <!-- Email -->
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-[#d4a853] rounded-lg flex items-center justify-center shrink-0">
+                                    <iconify-icon icon="solar:letter-linear" class="text-[#1a1f2e]"
+                                        width="22"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Email</h4>
+                                    <p class="text-[#e8e6e2]/60 text-sm mb-2">Have questions or need a quote? Reach out
+                                        anytime.</p>
+                                    <a href="mailto:fatherandsonsdrywallpros@gmail.com"
+                                        class="text-[#d4a853] hover:underline break-all">
+                                        fatherandsonsdrywallpros@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-[#d4a853] rounded-lg flex items-center justify-center shrink-0">
+                                    <iconify-icon icon="solar:phone-linear" class="text-[#1a1f2e]"
+                                        width="22"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Phone</h4>
+                                    <p class="text-[#e8e6e2]/60 text-sm mb-2">Give us a call for a free estimate or to
+                                        discuss your project.</p>
+                                    <a href="tel:+16513413697"
+                                        class="text-[#d4a853] hover:underline text-lg font-semibold">
+                                        (651) 341-3697
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Location -->
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-[#d4a853] rounded-lg flex items-center justify-center shrink-0">
+                                    <iconify-icon icon="solar:map-point-linear" class="text-[#1a1f2e]"
+                                        width="22"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Office</h4>
+                                    <p class="text-[#e8e6e2]/60 text-sm mb-2">Based in Burnsville, MN — proudly serving
+                                        the Twin Cities and surrounding areas.</p>
+                                    <span class="text-[#f7f5f2]">Burnsville, Minnesota</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Service Area Badge -->
+                        <div class="mt-10 pt-8 border-t border-[#f7f5f2]/10">
+                            <div class="flex items-center gap-3">
+                                <iconify-icon icon="solar:map-arrow-square-linear"
+                                    class="text-[#d4a853] text-2xl"></iconify-icon>
+                                <div>
+                                    <h4 class="font-semibold">Service Area</h4>
+                                    <p class="text-[#e8e6e2]/60 text-sm">Twin Cities Metro Area</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-16 bg-[#e8e6e2]/30">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-8 reveal">
+                <h2 class="text-2xl font-semibold text-[#1a1f2e] tracking-tight">Our Service Area</h2>
+                <p class="text-[#3d4a3e]/70">Serving the Twin Cities Metro Area and surrounding communities.</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-xl reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d180426.30698515037!2d-93.45091898803095!3d44.8548131762147!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87f629019d591b23%3A0x9dd57beaed3d8e24!2sBurnsville%2C%20MN!5e0!3m2!1sen!2sus!4v1704400000000!5m2!1sen!2sus"
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="map-filter hover:filter-none transition-all duration-500">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-[#1a1f2e] text-[#f7f5f2]">
+        <div class="max-w-3xl mx-auto px-6 text-center reveal">
+            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-6">Prefer to Call?</h2>
+            <p class="text-[#e8e6e2]/80 text-lg mb-8">
+                We're happy to discuss your project over the phone. Get a free estimate with no obligation.
+            </p>
+            <a href="tel:+16513413697"
+                class="inline-flex items-center gap-3 px-10 py-5 bg-[#d4a853] text-[#1a1f2e] rounded-lg font-semibold text-xl hover:bg-[#c4b396] transition-all shadow-lg shadow-[#d4a853]/20 transform hover:-translate-y-1">
+                <iconify-icon icon="solar:phone-calling-linear" width="28"></iconify-icon>
+                (651) 341-3697
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1f2e] text-[#e8e6e2] pt-20 pb-10 border-t border-[#f7f5f2]/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-60 w-auto">
+                    </a>
+                    <p class="text-sm text-[#e8e6e2]/60 mb-6">Family-run drywall experts serving the Twin Cities Metro
+                        Area.</p>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="index.html" class="hover:text-[#d4a853]">Home</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Services</a></li>
+                        <li><a href="gallery.html" class="hover:text-[#d4a853]">Gallery</a></li>
+                        <li><a href="about-us.html" class="hover:text-[#d4a853]">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Drywall Installation</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Finishing</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Repairs</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853]">Commercial</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-sm text-[#e8e6e2]/70">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:map-point-linear" class="mt-0.5 text-[#d4a853]"></iconify-icon>
+                            <span>Burnsville, Minnesota</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:phone-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="tel:+16513413697" class="hover:text-[#d4a853]">(651) 341-3697</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:letter-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="mailto:fatherandsonsdrywallpros@gmail.com"
+                                class="hover:text-[#d4a853] break-all">fatherandsonsdrywallpros@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-[#f7f5f2]/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#e8e6e2]/40">
+                <p>© 2024 Father & Sons Drywall. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-[#e8e6e2]">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#e8e6e2]">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Form submission handling (for Netlify)
+        const form = document.getElementById('contact-form');
+        const successMessage = document.getElementById('success-message');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', async (e) => {
+            // Allow Netlify to handle submission naturally
+            // This script just provides visual feedback
+
+            submitBtn.innerHTML = '<iconify-icon icon="solar:loading-linear" class="animate-spin" width="20"></iconify-icon> Sending...';
+            submitBtn.disabled = true;
+        });
+    </script>
+</body>
+
+</html>

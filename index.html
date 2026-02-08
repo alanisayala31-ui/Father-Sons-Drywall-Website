@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Father & Sons Drywall | Expert Drywall Installation in Twin Cities</title>
+    <meta name="description"
+        content="Family-run drywall installation services in the Twin Cities Metro Area. Clean, reliable, and professional. Get a free estimate today!">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-[#f7f5f2] text-[#3d4a3e] antialiased selection:bg-[#d4a853] selection:text-[#1a1f2e]">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-[#1a1f2e]/90 backdrop-blur-md border-b border-[#f7f5f2]/10">
+        <div class="w-full px-4 lg:px-8 2xl:px-16">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-36 w-auto">
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="text-sm text-[#d4a853] font-medium transition-colors">Home</a>
+                    <a href="services.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Services</a>
+                    <a href="gallery.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">Gallery</a>
+                    <a href="about-us.html"
+                        class="text-sm text-[#e8e6e2] hover:text-[#d4a853] font-medium transition-colors">About Us</a>
+                    <a href="contact.html"
+                        class="bg-[#d4a853] text-[#1a1f2e] hover:bg-[#c4b396] px-5 py-2.5 rounded text-sm font-semibold transition-all transform hover:scale-105">
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <label for="mobile-menu-toggle" class="lg:hidden cursor-pointer text-[#f7f5f2] hover:text-[#d4a853]">
+                    <iconify-icon icon="solar:hamburger-menu-linear" width="28"></iconify-icon>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Drawer -->
+    <input type="checkbox" id="mobile-menu-toggle" class="hidden">
+    <div id="overlay" class="fixed inset-0 bg-[#1a1f2e]/80 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-[#f7f5f2] z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col p-8">
+        <div class="flex justify-between items-center mb-10">
+            <span class="text-[#1a1f2e] font-semibold tracking-tight text-lg">MENU</span>
+            <label for="mobile-menu-toggle" class="cursor-pointer text-[#3d4a3e]">
+                <iconify-icon icon="solar:close-circle-linear" width="32"></iconify-icon>
+            </label>
+        </div>
+        <div class="flex flex-col gap-6">
+            <a href="index.html" class="text-xl font-medium text-[#d4a853]">Home</a>
+            <a href="services.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Services</a>
+            <a href="gallery.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">Gallery</a>
+            <a href="about-us.html" class="text-xl font-medium text-[#3d4a3e] hover:text-[#d4a853]">About Us</a>
+            <a href="contact.html"
+                class="mt-4 bg-[#1a1f2e] text-[#f7f5f2] text-center py-4 rounded font-semibold">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#1a1f2e]">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/hero/drywall-workspace-hero.jpeg" alt="Drywall Installation"
+                class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1a1f2e] via-[#1a1f2e]/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-20 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3d4a3e]/50 border border-[#f7f5f2]/10 backdrop-blur-sm mb-6 animate-fade-in-up">
+                <span class="w-2 h-2 rounded-full bg-[#d4a853]"></span>
+                <span class="text-xs font-medium text-[#e8e6e2] tracking-wide uppercase">Family-Run Business</span>
+            </div>
+
+            <h1
+                class="text-5xl md:text-7xl font-semibold text-[#f7f5f2] tracking-tight mb-6 leading-tight max-w-4xl mx-auto animate-fade-in-up delay-100">
+                Expert Drywall Installation <br><span class="text-[#c4b396]">Clean, Reliable, Family-Run</span>
+            </h1>
+
+            <p
+                class="text-lg md:text-xl text-[#e8e6e2]/80 max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in-up delay-200">
+                At Father & Sons Drywall, we pride ourselves on delivering top-notch drywall installation services
+                across the Twin Cities Metro Area. Our family-run business combines years of experience with a
+                commitment to quality and customer satisfaction.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up delay-300">
+                <a href="contact.html"
+                    class="w-full sm:w-auto px-8 py-4 bg-[#d4a853] text-[#1a1f2e] rounded font-semibold hover:bg-[#c4b396] transition-all transform hover:-translate-y-1 shadow-lg shadow-[#d4a853]/20 flex items-center justify-center gap-2">
+                    Get a Free Estimate
+                    <iconify-icon icon="solar:arrow-right-linear" width="20"></iconify-icon>
+                </a>
+                <a href="tel:+16513413697"
+                    class="w-full sm:w-auto px-8 py-4 border border-[#e8e6e2]/30 text-[#f7f5f2] rounded font-semibold hover:bg-[#f7f5f2]/10 transition-all backdrop-blur-sm flex items-center justify-center gap-2">
+                    <iconify-icon icon="solar:phone-linear" width="20"></iconify-icon>
+                    (651) 341-3697
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Area Section -->
+    <section class="py-20 lg:py-32 bg-[#f7f5f2] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Content -->
+                <div class="order-2 lg:order-1 reveal">
+                    <h2 class="text-3xl md:text-4xl font-semibold text-[#1a1f2e] tracking-tight mb-6">
+                        Serving Homes and Businesses <span class="text-[#3d4a3e] border-b-2 border-[#d4a853]">Across the
+                            Twin Cities</span>
+                    </h2>
+                    <p class="text-[#3d4a3e]/80 text-lg leading-relaxed mb-6">
+                        Whether you're remodeling a single room or managing a large construction site, our drywall team
+                        is ready to help. We bring a reliable work ethic, flexible scheduling, and a clean finish to
+                        every project — big or small.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:verified-check-linear" class="text-[#d4a853] mt-1 shrink-0"
+                                width="20"></iconify-icon>
+                            <span class="text-[#3d4a3e] font-medium">Residential & Commercial Projects</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:verified-check-linear" class="text-[#d4a853] mt-1 shrink-0"
+                                width="20"></iconify-icon>
+                            <span class="text-[#3d4a3e] font-medium">Quality Craftsmanship Guaranteed</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:verified-check-linear" class="text-[#d4a853] mt-1 shrink-0"
+                                width="20"></iconify-icon>
+                            <span class="text-[#3d4a3e] font-medium">Clean Job Sites, Every Time</span>
+                        </li>
+                    </ul>
+                    <a href="services.html"
+                        class="inline-flex items-center text-[#1a1f2e] font-semibold border-b border-[#1a1f2e] pb-0.5 hover:text-[#d4a853] hover:border-[#d4a853] transition-colors">
+                        View Our Services
+                        <iconify-icon icon="solar:arrow-right-up-linear" class="ml-2" width="18"></iconify-icon>
+                    </a>
+                </div>
+
+                <!-- Image -->
+                <div class="order-1 lg:order-2 relative group reveal">
+                    <div
+                        class="absolute -inset-4 bg-[#c4b396]/20 rounded-2xl rotate-3 group-hover:rotate-1 transition-transform duration-500">
+                    </div>
+                    <img src="assets/images/hero/drywall-installation.jpeg" alt="Drywall work in progress"
+                        class="relative w-full h-[500px] object-cover rounded-xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-white border-y border-[#e8e6e2]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-[#c4b396] font-semibold tracking-widest text-xs uppercase mb-2 block">Why Choose
+                    Us</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-[#1a1f2e] tracking-tight mb-4">Why Customers Choose
+                    Us</h2>
+                <p class="text-[#3d4a3e]/70">We understand that drywall is more than just walls — it's about creating a
+                    clean, smooth finish that sets the stage for everything else. Our goal is to make the process
+                    simple, stress-free, and done right the first time.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="p-8 rounded-xl border border-[#e8e6e2] bg-[#f7f5f2] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group reveal">
+                    <div
+                        class="w-12 h-12 bg-[#3d4a3e] rounded-lg flex items-center justify-center text-[#c4b396] mb-6 group-hover:scale-110 transition-transform">
+                        <iconify-icon icon="solar:clock-square-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-[#1a1f2e] mb-3 tracking-tight">Flexible, On-Time Scheduling
+                    </h3>
+                    <p class="text-[#3d4a3e]/70 leading-relaxed text-sm">
+                        We respect your time by showing up when promised and finishing the job on schedule — no
+                        surprises.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="p-8 rounded-xl border border-[#e8e6e2] bg-[#f7f5f2] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group reveal">
+                    <div
+                        class="w-12 h-12 bg-[#3d4a3e] rounded-lg flex items-center justify-center text-[#c4b396] mb-6 group-hover:scale-110 transition-transform">
+                        <iconify-icon icon="solar:ruler-pen-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-[#1a1f2e] mb-3 tracking-tight">Tailored to Your Project</h3>
+                    <p class="text-[#3d4a3e]/70 leading-relaxed text-sm">
+                        From single-room drywall installs to commercial builds, we adapt to meet your specific needs and
+                        plans.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="p-8 rounded-xl border border-[#e8e6e2] bg-[#f7f5f2] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group reveal">
+                    <div
+                        class="w-12 h-12 bg-[#3d4a3e] rounded-lg flex items-center justify-center text-[#c4b396] mb-6 group-hover:scale-110 transition-transform">
+                        <iconify-icon icon="solar:broom-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-[#1a1f2e] mb-3 tracking-tight">Clean Results, Every Time</h3>
+                    <p class="text-[#3d4a3e]/70 leading-relaxed text-sm">
+                        Our job isn't done until your space is spotless and ready for the next phase. Cleanliness is
+                        part of our service.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="py-20 lg:py-32 bg-[#e8e6e2]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-semibold text-[#1a1f2e] tracking-tight mb-2">Quality Drywall
+                        Services</h2>
+                    <p class="text-[#3d4a3e]/70">For your home and business needs.</p>
+                </div>
+                <a href="services.html"
+                    class="text-[#1a1f2e] font-medium flex items-center gap-2 hover:text-[#d4a853] transition-colors">
+                    View All Services <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <a href="services.html" class="group relative h-96 rounded-xl overflow-hidden block reveal">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+                    <img src="assets/images/gallery/gallery-residential-loft.jpeg"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        alt="Drywall Hanging">
+                    <div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+                        <div
+                            class="w-10 h-10 bg-[#f7f5f2]/20 backdrop-blur-md rounded flex items-center justify-center text-[#f7f5f2] mb-4 border border-[#f7f5f2]/20">
+                            <iconify-icon icon="solar:hammer-linear" width="20"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-semibold text-[#f7f5f2] mb-1">Expert Drywall Hanging</h3>
+                        <p
+                            class="text-[#e8e6e2]/80 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                            Top-notch installation and finishing tailored to your needs.</p>
+                    </div>
+                </a>
+
+                <!-- Service 2 -->
+                <a href="services.html" class="group relative h-96 rounded-xl overflow-hidden block reveal">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+                    <img src="assets/images/gallery/services-drywall-finishing.jpg"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        alt="Drywall Finishing">
+                    <div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+                        <div
+                            class="w-10 h-10 bg-[#f7f5f2]/20 backdrop-blur-md rounded flex items-center justify-center text-[#f7f5f2] mb-4 border border-[#f7f5f2]/20">
+                            <iconify-icon icon="solar:paint-roller-linear" width="20"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-semibold text-[#f7f5f2] mb-1">Smooth Finishes</h3>
+                        <p
+                            class="text-[#e8e6e2]/80 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                            A flawless surface ready for painting.</p>
+                    </div>
+                </a>
+
+                <!-- Service 3 -->
+                <a href="services.html" class="group relative h-96 rounded-xl overflow-hidden block reveal">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+                    <img src="assets/images/gallery/gallery-commercial-buildout.jpeg"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        alt="Reliable Repairs">
+                    <div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+                        <div
+                            class="w-10 h-10 bg-[#f7f5f2]/20 backdrop-blur-md rounded flex items-center justify-center text-[#f7f5f2] mb-4 border border-[#f7f5f2]/20">
+                            <iconify-icon icon="solar:settings-linear" width="20"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-semibold text-[#f7f5f2] mb-1">Reliable Repairs</h3>
+                        <p
+                            class="text-[#e8e6e2]/80 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                            Seamless repair solutions for any damage.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="py-20 bg-[#f7f5f2]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-semibold text-[#1a1f2e] tracking-tight mb-12 text-center reveal">
+                Project Showcase</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Gallery Items -->
+                <div class="group relative overflow-hidden rounded-lg aspect-[4/3] cursor-pointer reveal">
+                    <img src="assets/images/gallery/gallery-project-1.jpeg" alt="Project 1"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-[#1a1f2e]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6">
+                        <h4
+                            class="text-[#f7f5f2] font-semibold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            Residential Project</h4>
+                        <p
+                            class="text-[#c4b396] text-sm mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                            Twin Cities</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg aspect-[4/3] cursor-pointer reveal">
+                    <img src="assets/images/gallery/gallery-project-2.jpeg" alt="Project 2"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-[#1a1f2e]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6">
+                        <h4
+                            class="text-[#f7f5f2] font-semibold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            Commercial Office</h4>
+                        <p
+                            class="text-[#c4b396] text-sm mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                            Minneapolis</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg aspect-[4/3] cursor-pointer reveal">
+                    <img src="assets/images/gallery/gallery-project-3.jpeg" alt="Project 3"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-[#1a1f2e]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6">
+                        <h4
+                            class="text-[#f7f5f2] font-semibold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            Kitchen Remodel</h4>
+                        <p
+                            class="text-[#c4b396] text-sm mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                            Burnsville</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg aspect-[4/3] cursor-pointer reveal">
+                    <img src="assets/images/gallery/gallery-project-4.jpeg" alt="Project 4"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-[#1a1f2e]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6">
+                        <h4
+                            class="text-[#f7f5f2] font-semibold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            Living Room</h4>
+                        <p
+                            class="text-[#c4b396] text-sm mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                            St. Paul</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg aspect-[4/3] cursor-pointer md:col-span-2 reveal">
+                    <img src="assets/images/gallery/gallery-project-5.jpeg" alt="Project 5"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-[#1a1f2e]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6">
+                        <h4
+                            class="text-[#f7f5f2] font-semibold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            Complete Renovation</h4>
+                        <p
+                            class="text-[#c4b396] text-sm mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                            Eden Prairie</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-10 reveal">
+                <a href="gallery.html"
+                    class="inline-flex items-center gap-2 px-6 py-3 border border-[#1a1f2e] text-[#1a1f2e] rounded font-semibold hover:bg-[#1a1f2e] hover:text-[#f7f5f2] transition-all">
+                    View All Projects
+                    <iconify-icon icon="solar:arrow-right-linear" width="18"></iconify-icon>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="py-24 bg-[#1a1f2e] text-[#f7f5f2] relative">
+        <div class="max-w-4xl mx-auto px-6 text-center reveal">
+            <iconify-icon icon="solar:quote-up-square-linear" class="text-[#c4b396] mb-8 opacity-50"
+                width="60"></iconify-icon>
+
+            <blockquote class="text-2xl md:text-4xl font-medium leading-relaxed tracking-tight mb-8">
+                "Father & Sons Drywall did an amazing job on our home renovation. Professional, clean, and the quality
+                of work exceeded our expectations. Highly recommend!"
+            </blockquote>
+
+            <div class="flex items-center justify-center gap-4">
+                <div
+                    class="w-12 h-12 bg-[#3d4a3e] rounded-full flex items-center justify-center font-bold text-[#d4a853] text-lg">
+                    TC</div>
+                <div class="text-left">
+                    <div class="font-semibold text-[#f7f5f2]">Twin Cities Homeowner</div>
+                    <div class="text-[#c4b396] text-sm">Burnsville, MN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-[#c4b396]/10 to-[#f7f5f2]">
+        <div class="max-w-3xl mx-auto px-6 text-center reveal">
+            <h2 class="text-4xl md:text-5xl font-semibold text-[#1a1f2e] tracking-tight mb-6">Get in Touch with Us</h2>
+            <p class="text-[#3d4a3e]/80 text-lg mb-10">
+                We're here to assist you with all your drywall needs across the Twin Cities Metro Area. Contact us today
+                for a reliable and clean service that prioritizes your satisfaction.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+16513413697"
+                    class="px-8 py-4 bg-[#1a1f2e] text-[#f7f5f2] rounded font-semibold hover:bg-[#3d4a3e] transition-all shadow-lg flex items-center justify-center gap-2">
+                    <iconify-icon icon="solar:phone-linear" width="20"></iconify-icon>
+                    Call (651) 341-3697
+                </a>
+                <a href="contact.html"
+                    class="px-8 py-4 bg-[#d4a853] text-[#1a1f2e] rounded font-semibold hover:bg-[#c4b396] transition-all shadow-lg shadow-[#d4a853]/20">
+                    Get a Free Estimate
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1f2e] text-[#e8e6e2] pt-20 pb-10 border-t border-[#f7f5f2]/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <img src="assets/images/logos/logo.png" alt="Father & Sons Drywall" class="h-60 w-auto">
+                    </a>
+                    <p class="text-sm text-[#e8e6e2]/60 mb-6">
+                        Family-run drywall experts serving the Twin Cities Metro Area with quality craftsmanship and
+                        customer satisfaction.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="index.html" class="hover:text-[#d4a853] transition-colors">Home</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853] transition-colors">Services</a></li>
+                        <li><a href="gallery.html" class="hover:text-[#d4a853] transition-colors">Gallery</a></li>
+                        <li><a href="about-us.html" class="hover:text-[#d4a853] transition-colors">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm text-[#e8e6e2]/70">
+                        <li><a href="services.html" class="hover:text-[#d4a853] transition-colors">Drywall
+                                Installation</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853] transition-colors">Drywall Finishing</a>
+                        </li>
+                        <li><a href="services.html" class="hover:text-[#d4a853] transition-colors">Repairs</a></li>
+                        <li><a href="services.html" class="hover:text-[#d4a853] transition-colors">Commercial
+                                Projects</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-[#f7f5f2] font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-sm text-[#e8e6e2]/70">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:map-point-linear" class="mt-0.5 text-[#d4a853]"></iconify-icon>
+                            <span>Burnsville, Minnesota</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:phone-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="tel:+16513413697" class="hover:text-[#d4a853] transition-colors">(651) 341-3697</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:letter-linear" class="text-[#d4a853]"></iconify-icon>
+                            <a href="mailto:fatherandsonsdrywallpros@gmail.com"
+                                class="hover:text-[#d4a853] transition-colors break-all">fatherandsonsdrywallpros@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="pt-8 border-t border-[#f7f5f2]/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#e8e6e2]/40">
+                <p>© 2024 Father & Sons Drywall. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-[#e8e6e2]">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#e8e6e2]">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
